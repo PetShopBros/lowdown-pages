@@ -1,0 +1,257 @@
+{
+  "schema": "lowdown-server-page/1",
+  "name": "io.github.flgisimone/agentrica",
+  "page_url": "https://petshopbros.github.io/lowdown-pages/servers/io.github.flgisimone/agentrica.html",
+  "json_url": "https://petshopbros.github.io/lowdown-pages/servers/io.github.flgisimone/agentrica.json",
+  "api_url": "https://lowdown-proxy.vercel.app/api/reputation/mcp:io.github.flgisimone/agentrica",
+  "facts": [
+    {
+      "code": "declared_package_deprecated",
+      "registry_type": "npm",
+      "identifier": "@agentrica/mcp",
+      "version": "0.22.0",
+      "since": {
+        "on": "2026-11-28",
+        "basis": "change"
+      }
+    }
+  ],
+  "registry": {
+    "status": "active",
+    "version": "0.19.0",
+    "first_seen_on": "2026-11-16",
+    "baseline": false,
+    "removed_on": null,
+    "changes": [
+      {
+        "detected_on": "2026-11-16",
+        "kind": "new",
+        "old_value": null,
+        "new_value": null
+      },
+      {
+        "detected_on": "2026-11-17",
+        "kind": "packages",
+        "old_value": null,
+        "new_value": null
+      },
+      {
+        "detected_on": "2026-11-17",
+        "kind": "version",
+        "old_value": "0.3.1",
+        "new_value": "0.4.0"
+      },
+      {
+        "detected_on": "2026-11-18",
+        "kind": "packages",
+        "old_value": null,
+        "new_value": null
+      },
+      {
+        "detected_on": "2026-11-18",
+        "kind": "version",
+        "old_value": "0.4.0",
+        "new_value": "0.5.0"
+      },
+      {
+        "detected_on": "2026-11-20",
+        "kind": "packages",
+        "old_value": null,
+        "new_value": null
+      },
+      {
+        "detected_on": "2026-11-20",
+        "kind": "version",
+        "old_value": "0.5.0",
+        "new_value": "0.7.1"
+      },
+      {
+        "detected_on": "2026-11-22",
+        "kind": "packages",
+        "old_value": null,
+        "new_value": null
+      },
+      {
+        "detected_on": "2026-11-22",
+        "kind": "version",
+        "old_value": "0.7.1",
+        "new_value": "0.8.0"
+      },
+      {
+        "detected_on": "2026-11-23",
+        "kind": "packages",
+        "old_value": null,
+        "new_value": null
+      },
+      {
+        "detected_on": "2026-11-23",
+        "kind": "version",
+        "old_value": "0.8.0",
+        "new_value": "0.11.0"
+      },
+      {
+        "detected_on": "2026-11-24",
+        "kind": "description",
+        "old_value": null,
+        "new_value": null
+      },
+      {
+        "detected_on": "2026-11-24",
+        "kind": "packages",
+        "old_value": null,
+        "new_value": null
+      },
+      {
+        "detected_on": "2026-11-24",
+        "kind": "version",
+        "old_value": "0.11.0",
+        "new_value": "0.11.1"
+      },
+      {
+        "detected_on": "2026-11-25",
+        "kind": "packages",
+        "old_value": null,
+        "new_value": null
+      },
+      {
+        "detected_on": "2026-11-25",
+        "kind": "version",
+        "old_value": "0.11.1",
+        "new_value": "0.13.0"
+      },
+      {
+        "detected_on": "2026-11-26",
+        "kind": "packages",
+        "old_value": null,
+        "new_value": null
+      },
+      {
+        "detected_on": "2026-11-26",
+        "kind": "version",
+        "old_value": "0.13.0",
+        "new_value": "0.17.0"
+      },
+      {
+        "detected_on": "2026-11-27",
+        "kind": "packages",
+        "old_value": null,
+        "new_value": null
+      },
+      {
+        "detected_on": "2026-11-27",
+        "kind": "version",
+        "old_value": "0.17.0",
+        "new_value": "0.17.1"
+      },
+      {
+        "detected_on": "2026-11-28",
+        "kind": "packages",
+        "old_value": null,
+        "new_value": null
+      },
+      {
+        "detected_on": "2026-11-28",
+        "kind": "version",
+        "old_value": "0.17.1",
+        "new_value": "0.19.0"
+      }
+    ]
+  },
+  "packages": [
+    {
+      "registry_type": "npm",
+      "identifier": "@agentrica/mcp",
+      "declared_version": "0.19.0",
+      "transport": "stdio",
+      "state": {
+        "status": "found",
+        "latest": "0.22.0",
+        "deprecated": true,
+        "not_found_confirmed": false
+      },
+      "first_checked_on": "2026-11-16",
+      "events": [
+        {
+          "detected_on": "2026-11-18",
+          "kind": "latest_changed",
+          "old_value": "0.4.0",
+          "new_value": "0.5.0"
+        },
+        {
+          "detected_on": "2026-11-19",
+          "kind": "latest_changed",
+          "old_value": "0.5.0",
+          "new_value": "0.7.1"
+        },
+        {
+          "detected_on": "2026-11-21",
+          "kind": "latest_changed",
+          "old_value": "0.7.1",
+          "new_value": "0.8.0"
+        },
+        {
+          "detected_on": "2026-11-22",
+          "kind": "latest_changed",
+          "old_value": "0.8.0",
+          "new_value": "0.9.0"
+        },
+        {
+          "detected_on": "2026-11-23",
+          "kind": "latest_changed",
+          "old_value": "0.9.0",
+          "new_value": "0.11.0"
+        },
+        {
+          "detected_on": "2026-11-24",
+          "kind": "latest_changed",
+          "old_value": "0.11.0",
+          "new_value": "0.12.0"
+        },
+        {
+          "detected_on": "2026-11-25",
+          "kind": "latest_changed",
+          "old_value": "0.12.0",
+          "new_value": "0.15.1"
+        },
+        {
+          "detected_on": "2026-11-26",
+          "kind": "latest_changed",
+          "old_value": "0.15.1",
+          "new_value": "0.17.1"
+        },
+        {
+          "detected_on": "2026-11-27",
+          "kind": "latest_changed",
+          "old_value": "0.17.1",
+          "new_value": "0.19.0"
+        },
+        {
+          "detected_on": "2026-11-28",
+          "kind": "deprecated",
+          "old_value": "0.22.0",
+          "new_value": null
+        },
+        {
+          "detected_on": "2026-11-28",
+          "kind": "latest_changed",
+          "old_value": "0.19.0",
+          "new_value": "0.22.0"
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "Package code was not installed or run.",
+    "Deprecation messages, yank reasons, descriptions and READMEs are not stored.",
+    "Deprecated, yanked and project status are flags set on npm or PyPI by the package owner or index. They are not a judgment by Lowdown.",
+    "HTTP 404 facts are listed only after a later check also returned 404.",
+    "\"First recorded\" is the date Lowdown first saw a state, not the date the state began."
+  ],
+  "source": {
+    "name": "Lowdown",
+    "dataset": "https://github.com/PetShopBros/lowdown-data",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Lowdown (https://github.com/PetShopBros/lowdown-data), CC BY 4.0"
+  }
+}
