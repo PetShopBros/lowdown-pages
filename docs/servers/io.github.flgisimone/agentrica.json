@@ -17,8 +17,8 @@
     }
   ],
   "registry": {
-    "status": "active",
-    "version": "0.19.0",
+    "status": "deprecated",
+    "version": "0.22.0",
     "first_seen_on": "2026-11-16",
     "baseline": false,
     "removed_on": null,
@@ -154,6 +154,24 @@
         "kind": "version",
         "old_value": "0.17.1",
         "new_value": "0.19.0"
+      },
+      {
+        "detected_on": "2026-11-29",
+        "kind": "packages",
+        "old_value": null,
+        "new_value": null
+      },
+      {
+        "detected_on": "2026-11-29",
+        "kind": "status",
+        "old_value": "active",
+        "new_value": "deprecated"
+      },
+      {
+        "detected_on": "2026-11-29",
+        "kind": "version",
+        "old_value": "0.19.0",
+        "new_value": "0.22.0"
       }
     ]
   },
@@ -161,7 +179,7 @@
     {
       "registry_type": "npm",
       "identifier": "@agentrica/mcp",
-      "declared_version": "0.19.0",
+      "declared_version": "0.22.0",
       "transport": "stdio",
       "state": {
         "status": "found",
