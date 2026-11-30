@@ -7,17 +7,42 @@
   "facts": [],
   "registry": {
     "status": "active",
-    "version": "1.0.1",
+    "version": "3.0.0",
     "first_seen_on": "2026-10-19",
     "baseline": true,
     "removed_on": null,
-    "changes": []
+    "changes": [
+      {
+        "detected_on": "2026-11-30",
+        "kind": "description",
+        "old_value": null,
+        "new_value": null
+      },
+      {
+        "detected_on": "2026-11-30",
+        "kind": "packages",
+        "old_value": null,
+        "new_value": null
+      },
+      {
+        "detected_on": "2026-11-30",
+        "kind": "remotes",
+        "old_value": null,
+        "new_value": null
+      },
+      {
+        "detected_on": "2026-11-30",
+        "kind": "version",
+        "old_value": "1.0.1",
+        "new_value": "3.0.0"
+      }
+    ]
   },
   "packages": [
     {
       "registry_type": "npm",
       "identifier": "@khalidsaidi/a2abench-mcp",
-      "declared_version": "1.0.1",
+      "declared_version": "3.0.0",
       "transport": "stdio",
       "state": {
         "status": "found",
