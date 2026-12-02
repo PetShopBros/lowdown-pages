@@ -4,18 +4,7 @@
   "page_url": "https://petshopbros.github.io/lowdown-pages/servers/io.github.darknodebros/elesync.html",
   "json_url": "https://petshopbros.github.io/lowdown-pages/servers/io.github.darknodebros/elesync.json",
   "api_url": "https://lowdown-proxy.vercel.app/api/reputation/mcp:io.github.darknodebros/elesync",
-  "facts": [
-    {
-      "code": "declared_package_not_found",
-      "registry_type": "pypi",
-      "identifier": "elesync",
-      "not_found_kind": "no_project",
-      "since": {
-        "on": "2026-10-23",
-        "basis": "first_check"
-      }
-    }
-  ],
+  "facts": [],
   "registry": {
     "status": "active",
     "version": "1.24.81",
@@ -62,15 +51,22 @@
       "declared_version": "1.24.81",
       "transport": "stdio",
       "state": {
-        "status": "not_found",
-        "latest": null,
-        "latest_yanked": null,
-        "project_status": null,
-        "not_found_kind": "no_project",
-        "not_found_confirmed": true
+        "status": "found",
+        "latest": "1.24.81",
+        "latest_yanked": false,
+        "project_status": "active",
+        "not_found_kind": null,
+        "not_found_confirmed": false
       },
       "first_checked_on": "2026-10-23",
-      "events": []
+      "events": [
+        {
+          "detected_on": "2026-12-02",
+          "kind": "restored",
+          "old_value": null,
+          "new_value": "1.24.81"
+        }
+      ]
     }
   ],
   "limits": [

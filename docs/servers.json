@@ -1,8 +1,8 @@
 {
   "schema": "lowdown-server-index/1",
-  "data_as_of": "2026-12-02T15:45:28.334+00:00",
+  "data_as_of": "2026-12-02T20:37:10.194+00:00",
   "count": 743,
-  "with_facts": 713,
+  "with_facts": 712,
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "servers": [
@@ -275,7 +275,7 @@
       "facts": [
         "declared_package_project_status"
       ],
-      "last_checked_on": "2026-12-01"
+      "last_checked_on": "2026-12-02"
     },
     {
       "name": "com.linebreakapp/linebreak-gate",
@@ -284,7 +284,7 @@
       "facts": [
         "declared_package_yanked"
       ],
-      "last_checked_on": "2026-12-01"
+      "last_checked_on": "2026-12-02"
     },
     {
       "name": "com.mathismeadows/roamer-mcp",
@@ -1534,7 +1534,7 @@
       "facts": [
         "declared_package_yanked"
       ],
-      "last_checked_on": "2026-12-01"
+      "last_checked_on": "2026-12-02"
     },
     {
       "name": "io.github.Braynexservices/nigeria-admin-divisions",
@@ -1667,7 +1667,7 @@
       "facts": [
         "declared_package_yanked"
       ],
-      "last_checked_on": "2026-12-01"
+      "last_checked_on": "2026-12-02"
     },
     {
       "name": "io.github.Chill-AI-Space/vault",
@@ -1971,7 +1971,7 @@
       "facts": [
         "declared_package_yanked"
       ],
-      "last_checked_on": "2026-12-01"
+      "last_checked_on": "2026-12-02"
     },
     {
       "name": "io.github.Looney-tic/intel-overdrive",
@@ -2079,7 +2079,7 @@
       "facts": [
         "declared_package_project_status"
       ],
-      "last_checked_on": "2026-12-01"
+      "last_checked_on": "2026-12-02"
     },
     {
       "name": "io.github.Ratnaditya-J/spineframe",
@@ -2295,7 +2295,7 @@
       "facts": [
         "declared_package_not_found"
       ],
-      "last_checked_on": "2026-12-01"
+      "last_checked_on": "2026-12-02"
     },
     {
       "name": "io.github.UltraStarz/x402-sms",
@@ -2358,7 +2358,7 @@
       "facts": [
         "declared_package_project_status"
       ],
-      "last_checked_on": "2026-12-01"
+      "last_checked_on": "2026-12-02"
     },
     {
       "name": "io.github.Yarmoluk/ckg-mcp",
@@ -2367,7 +2367,7 @@
       "facts": [
         "declared_package_yanked"
       ],
-      "last_checked_on": "2026-12-01"
+      "last_checked_on": "2026-12-02"
     },
     {
       "name": "io.github.YawLabs/mcph",
@@ -2412,7 +2412,7 @@
       "facts": [
         "declared_package_project_status"
       ],
-      "last_checked_on": "2026-12-01"
+      "last_checked_on": "2026-12-02"
     },
     {
       "name": "io.github.abhishekash/mcp-trace-inspector",
@@ -2421,7 +2421,7 @@
       "facts": [
         "declared_package_not_found"
       ],
-      "last_checked_on": "2026-12-01"
+      "last_checked_on": "2026-12-02"
     },
     {
       "name": "io.github.adarshba/bitbucket-data-center-mcp",
@@ -2637,7 +2637,7 @@
       "facts": [
         "declared_package_not_found"
       ],
-      "last_checked_on": "2026-12-01"
+      "last_checked_on": "2026-12-02"
     },
     {
       "name": "io.github.benswel/qr-for-agent",
@@ -2673,7 +2673,7 @@
       "facts": [
         "declared_package_not_found"
       ],
-      "last_checked_on": "2026-12-01"
+      "last_checked_on": "2026-12-02"
     },
     {
       "name": "io.github.briangaoo/totem",
@@ -3069,10 +3069,8 @@
       "name": "io.github.darknodebros/elesync",
       "page": "https://petshopbros.github.io/lowdown-pages/servers/io.github.darknodebros/elesync.html",
       "json": "https://petshopbros.github.io/lowdown-pages/servers/io.github.darknodebros/elesync.json",
-      "facts": [
-        "declared_package_not_found"
-      ],
-      "last_checked_on": "2026-11-22"
+      "facts": [],
+      "last_checked_on": "2026-12-02"
     },
     {
       "name": "io.github.dataraum/dataraum",
@@ -3135,7 +3133,7 @@
       "facts": [
         "declared_package_not_found"
       ],
-      "last_checked_on": "2026-12-01"
+      "last_checked_on": "2026-12-02"
     },
     {
       "name": "io.github.donnywin85/bsc-dex-spread",
@@ -3432,7 +3430,7 @@
       "facts": [
         "declared_package_yanked"
       ],
-      "last_checked_on": "2026-12-01"
+      "last_checked_on": "2026-12-02"
     },
     {
       "name": "io.github.globallayer/mcp-server",
@@ -3459,7 +3457,7 @@
       "facts": [
         "declared_package_deprecated"
       ],
-      "last_checked_on": "2026-12-01"
+      "last_checked_on": "2026-12-02"
     },
     {
       "name": "io.github.h1-hunt/mintclub",
@@ -3511,7 +3509,7 @@
       "facts": [
         "declared_package_project_status"
       ],
-      "last_checked_on": "2026-12-01"
+      "last_checked_on": "2026-12-02"
     },
     {
       "name": "io.github.hlix-ai/hlix",
@@ -3628,7 +3626,7 @@
       "facts": [
         "declared_package_yanked"
       ],
-      "last_checked_on": "2026-12-01"
+      "last_checked_on": "2026-12-02"
     },
     {
       "name": "io.github.ipezygj/evalgate",
@@ -3637,7 +3635,7 @@
       "facts": [
         "declared_package_not_found"
       ],
-      "last_checked_on": "2026-12-01"
+      "last_checked_on": "2026-12-02"
     },
     {
       "name": "io.github.isaacviannadev/spikeme",
@@ -3709,7 +3707,7 @@
       "facts": [
         "declared_package_project_status"
       ],
-      "last_checked_on": "2026-12-01"
+      "last_checked_on": "2026-12-02"
     },
     {
       "name": "io.github.jfarcand/iphone-mirroir-mcp",
@@ -5197,7 +5195,7 @@
       "facts": [
         "declared_package_not_found"
       ],
-      "last_checked_on": "2026-12-01"
+      "last_checked_on": "2026-12-02"
     },
     {
       "name": "io.github.lambdabypi/leangate",
@@ -5206,7 +5204,7 @@
       "facts": [
         "declared_package_not_found"
       ],
-      "last_checked_on": "2026-12-01"
+      "last_checked_on": "2026-12-02"
     },
     {
       "name": "io.github.levnikolaevich/hex-graph-mcp",
@@ -5305,7 +5303,7 @@
       "facts": [
         "declared_package_not_found"
       ],
-      "last_checked_on": "2026-12-01"
+      "last_checked_on": "2026-12-02"
     },
     {
       "name": "io.github.mariorojasmz/apolo-cad",
@@ -5314,7 +5312,7 @@
       "facts": [
         "declared_package_yanked"
       ],
-      "last_checked_on": "2026-12-01"
+      "last_checked_on": "2026-12-02"
     },
     {
       "name": "io.github.markusvankempen/wxo-agent-mcp",
@@ -5333,7 +5331,7 @@
         "declared_package_deprecated",
         "declared_package_yanked"
       ],
-      "last_checked_on": "2026-12-01"
+      "last_checked_on": "2026-12-02"
     },
     {
       "name": "io.github.meltingpixelsai/harvey-budget",
@@ -5674,7 +5672,7 @@
       "facts": [
         "declared_package_yanked"
       ],
-      "last_checked_on": "2026-12-01"
+      "last_checked_on": "2026-12-02"
     },
     {
       "name": "io.github.phuongddx/codeintel",
@@ -5692,7 +5690,7 @@
       "facts": [
         "declared_package_yanked"
       ],
-      "last_checked_on": "2026-12-01"
+      "last_checked_on": "2026-12-02"
     },
     {
       "name": "io.github.pipeworx-io/terminal49",
@@ -5710,7 +5708,7 @@
       "facts": [
         "declared_package_project_status"
       ],
-      "last_checked_on": "2026-12-01"
+      "last_checked_on": "2026-12-02"
     },
     {
       "name": "io.github.pironjulien/nexus-windows-claude",
@@ -5719,7 +5717,7 @@
       "facts": [
         "declared_package_project_status"
       ],
-      "last_checked_on": "2026-12-01"
+      "last_checked_on": "2026-12-02"
     },
     {
       "name": "io.github.pironjulien/nexus-windows-codex",
@@ -5764,7 +5762,7 @@
       "facts": [
         "declared_package_yanked"
       ],
-      "last_checked_on": "2026-12-01"
+      "last_checked_on": "2026-12-02"
     },
     {
       "name": "io.github.qso-graph/qsp-mcp",
@@ -5773,7 +5771,7 @@
       "facts": [
         "declared_package_yanked"
       ],
-      "last_checked_on": "2026-12-01"
+      "last_checked_on": "2026-12-02"
     },
     {
       "name": "io.github.qune-tech/ocds-mcp",
@@ -5791,7 +5789,7 @@
       "facts": [
         "declared_package_yanked"
       ],
-      "last_checked_on": "2026-12-01"
+      "last_checked_on": "2026-12-02"
     },
     {
       "name": "io.github.railwayapp/mcp-server",
@@ -5809,7 +5807,7 @@
       "facts": [
         "declared_package_project_status"
       ],
-      "last_checked_on": "2026-12-01"
+      "last_checked_on": "2026-12-02"
     },
     {
       "name": "io.github.ramaris-app/mcp-server",
@@ -5908,7 +5906,7 @@
       "facts": [
         "declared_package_project_status"
       ],
-      "last_checked_on": "2026-12-01"
+      "last_checked_on": "2026-12-02"
     },
     {
       "name": "io.github.scratchpad-sh/scratchpad",
@@ -5978,7 +5976,7 @@
       "facts": [
         "declared_package_project_status"
       ],
-      "last_checked_on": "2026-12-01"
+      "last_checked_on": "2026-12-02"
     },
     {
       "name": "io.github.simplemindedbot/mnemex",
@@ -5987,7 +5985,7 @@
       "facts": [
         "declared_package_yanked"
       ],
-      "last_checked_on": "2026-12-01"
+      "last_checked_on": "2026-12-02"
     },
     {
       "name": "io.github.sjk4425/ncloud-gov",
@@ -6005,7 +6003,7 @@
       "facts": [
         "declared_package_project_status"
       ],
-      "last_checked_on": "2026-12-01"
+      "last_checked_on": "2026-12-02"
     },
     {
       "name": "io.github.stillmarcus24/stillos-notary",
@@ -6215,7 +6213,7 @@
       "facts": [
         "declared_package_yanked"
       ],
-      "last_checked_on": "2026-12-01"
+      "last_checked_on": "2026-12-02"
     },
     {
       "name": "io.github.up2itnow0822/agentpay",
@@ -6427,7 +6425,7 @@
       "facts": [
         "declared_package_project_status"
       ],
-      "last_checked_on": "2026-12-01"
+      "last_checked_on": "2026-12-02"
     },
     {
       "name": "io.github.yakuphanycl/instinct",
@@ -6463,7 +6461,7 @@
       "facts": [
         "declared_package_yanked"
       ],
-      "last_checked_on": "2026-12-01"
+      "last_checked_on": "2026-12-02"
     },
     {
       "name": "io.github.zdravo-ai/zdravo-cursor",
