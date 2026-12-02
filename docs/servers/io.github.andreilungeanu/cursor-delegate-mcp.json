@@ -18,7 +18,7 @@
   ],
   "registry": {
     "status": "active",
-    "version": "3.4.0",
+    "version": "3.5.0",
     "first_seen_on": "2026-10-19",
     "baseline": true,
     "removed_on": null,
@@ -124,6 +124,18 @@
         "kind": "version",
         "old_value": "3.2.0",
         "new_value": "3.4.0"
+      },
+      {
+        "detected_on": "2026-12-02",
+        "kind": "packages",
+        "old_value": null,
+        "new_value": null
+      },
+      {
+        "detected_on": "2026-12-02",
+        "kind": "version",
+        "old_value": "3.4.0",
+        "new_value": "3.5.0"
       }
     ]
   },
@@ -131,7 +143,7 @@
     {
       "registry_type": "npm",
       "identifier": "cursor-delegate-mcp",
-      "declared_version": "3.4.0",
+      "declared_version": "3.5.0",
       "transport": "stdio",
       "state": {
         "status": "found",
