@@ -1,0 +1,113 @@
+{
+  "schema": "lowdown-server-page/1",
+  "name": "io.github.aidemd-mcp/aidemd",
+  "page_url": "https://petshopbros.github.io/lowdown-pages/servers/io.github.aidemd-mcp/aidemd.html",
+  "json_url": "https://petshopbros.github.io/lowdown-pages/servers/io.github.aidemd-mcp/aidemd.json",
+  "api_url": "https://lowdown-proxy.vercel.app/api/reputation/mcp:io.github.aidemd-mcp/aidemd",
+  "facts": [
+    {
+      "code": "declared_package_deprecated",
+      "registry_type": "npm",
+      "identifier": "@aidemd-mcp/aidemd",
+      "version": "0.25.0",
+      "since": {
+        "on": "2026-12-03",
+        "basis": "change"
+      }
+    }
+  ],
+  "registry": {
+    "status": "active",
+    "version": "0.24.0",
+    "first_seen_on": "2026-11-30",
+    "baseline": false,
+    "removed_on": null,
+    "changes": [
+      {
+        "detected_on": "2026-11-30",
+        "kind": "new",
+        "old_value": null,
+        "new_value": null
+      },
+      {
+        "detected_on": "2026-12-01",
+        "kind": "packages",
+        "old_value": null,
+        "new_value": null
+      },
+      {
+        "detected_on": "2026-12-01",
+        "kind": "version",
+        "old_value": "0.21.1",
+        "new_value": "0.22.0"
+      },
+      {
+        "detected_on": "2026-12-02",
+        "kind": "packages",
+        "old_value": null,
+        "new_value": null
+      },
+      {
+        "detected_on": "2026-12-02",
+        "kind": "version",
+        "old_value": "0.22.0",
+        "new_value": "0.24.0"
+      }
+    ]
+  },
+  "packages": [
+    {
+      "registry_type": "npm",
+      "identifier": "@aidemd-mcp/aidemd",
+      "declared_version": "0.24.0",
+      "transport": "stdio",
+      "state": {
+        "status": "found",
+        "latest": "0.25.0",
+        "deprecated": true,
+        "not_found_confirmed": false
+      },
+      "first_checked_on": "2026-11-30",
+      "events": [
+        {
+          "detected_on": "2026-12-01",
+          "kind": "latest_changed",
+          "old_value": "0.22.0",
+          "new_value": "0.23.0"
+        },
+        {
+          "detected_on": "2026-12-02",
+          "kind": "latest_changed",
+          "old_value": "0.23.0",
+          "new_value": "0.24.0"
+        },
+        {
+          "detected_on": "2026-12-03",
+          "kind": "deprecated",
+          "old_value": "0.25.0",
+          "new_value": null
+        },
+        {
+          "detected_on": "2026-12-03",
+          "kind": "latest_changed",
+          "old_value": "0.24.0",
+          "new_value": "0.25.0"
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "Package code was not installed or run.",
+    "Deprecation messages, yank reasons, descriptions and READMEs are not stored.",
+    "Deprecated, yanked and project status are flags set on npm or PyPI by the package owner or index. They are not a judgment by Lowdown.",
+    "HTTP 404 facts are listed only after a later check also returned 404.",
+    "\"First recorded\" is the date Lowdown first saw a state, not the date the state began."
+  ],
+  "source": {
+    "name": "Lowdown",
+    "dataset": "https://github.com/PetShopBros/lowdown-data",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Lowdown (https://github.com/PetShopBros/lowdown-data), CC BY 4.0"
+  }
+}
