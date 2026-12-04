@@ -4,18 +4,7 @@
   "page_url": "https://petshopbros.github.io/lowdown-pages/servers/io.github.yarmoluk/ckg-mcp.html",
   "json_url": "https://petshopbros.github.io/lowdown-pages/servers/io.github.yarmoluk/ckg-mcp.json",
   "api_url": "https://lowdown-proxy.vercel.app/api/reputation/mcp:io.github.Yarmoluk/ckg-mcp",
-  "facts": [
-    {
-      "code": "declared_package_yanked",
-      "registry_type": "pypi",
-      "identifier": "ckg-mcp",
-      "version": "0.9.4",
-      "since": {
-        "on": "2026-10-23",
-        "basis": "first_check"
-      }
-    }
-  ],
+  "facts": [],
   "registry": {
     "status": "active",
     "version": "0.7.9",
@@ -31,15 +20,22 @@
       "declared_version": "0.7.9",
       "transport": "stdio",
       "state": {
-        "status": "found",
-        "latest": "0.9.4",
-        "latest_yanked": true,
+        "status": "not_found",
+        "latest": null,
+        "latest_yanked": null,
         "project_status": "active",
-        "not_found_kind": null,
+        "not_found_kind": "no_releases",
         "not_found_confirmed": false
       },
       "first_checked_on": "2026-10-23",
-      "events": []
+      "events": [
+        {
+          "detected_on": "2026-12-04",
+          "kind": "not_found",
+          "old_value": "0.9.4",
+          "new_value": null
+        }
+      ]
     }
   ],
   "limits": [
