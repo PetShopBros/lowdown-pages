@@ -2,7 +2,7 @@
   "schema": "lowdown-server-index/1",
   "data_as_of": "2026-12-04T20:37:21.052+00:00",
   "count": 750,
-  "with_facts": 718,
+  "with_facts": 717,
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "servers": [
@@ -6652,10 +6652,8 @@
       "name": "sh.gaffer/mcp",
       "page": "https://petshopbros.github.io/lowdown-pages/servers/sh.gaffer/mcp.html",
       "json": "https://petshopbros.github.io/lowdown-pages/servers/sh.gaffer/mcp.json",
-      "facts": [
-        "declared_package_deprecated"
-      ],
-      "last_checked_on": "2026-12-04"
+      "facts": [],
+      "last_checked_on": null
     },
     {
       "name": "studio.kynth/core",
