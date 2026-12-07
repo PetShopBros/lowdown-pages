@@ -18,17 +18,30 @@
   ],
   "registry": {
     "status": "active",
-    "version": "0.2.1",
+    "version": "0.1.1",
     "first_seen_on": "2026-10-19",
     "baseline": true,
     "removed_on": null,
-    "changes": []
+    "changes": [
+      {
+        "detected_on": "2026-12-07",
+        "kind": "packages",
+        "old_value": null,
+        "new_value": null
+      },
+      {
+        "detected_on": "2026-12-07",
+        "kind": "version",
+        "old_value": "0.2.1",
+        "new_value": "0.1.1"
+      }
+    ]
   },
   "packages": [
     {
       "registry_type": "pypi",
       "identifier": "agent-tripwire",
-      "declared_version": "0.2.1",
+      "declared_version": "0.1.1",
       "transport": "stdio",
       "state": {
         "status": "found",

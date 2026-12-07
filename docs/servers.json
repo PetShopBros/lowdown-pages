@@ -2,7 +2,7 @@
   "schema": "lowdown-server-index/1",
   "data_as_of": "2026-12-06T20:37:15.37+00:00",
   "count": 752,
-  "with_facts": 720,
+  "with_facts": 716,
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "servers": [
@@ -2382,10 +2382,8 @@
       "name": "io.github.Yarmoluk/ckg-mcp",
       "page": "https://petshopbros.github.io/lowdown-pages/servers/io.github.yarmoluk/ckg-mcp.html",
       "json": "https://petshopbros.github.io/lowdown-pages/servers/io.github.yarmoluk/ckg-mcp.json",
-      "facts": [
-        "declared_package_not_found"
-      ],
-      "last_checked_on": "2026-12-06"
+      "facts": [],
+      "last_checked_on": null
     },
     {
       "name": "io.github.YawLabs/mcph",
@@ -2436,10 +2434,8 @@
       "name": "io.github.abhishekash/mcp-trace-inspector",
       "page": "https://petshopbros.github.io/lowdown-pages/servers/io.github.abhishekash/mcp-trace-inspector.html",
       "json": "https://petshopbros.github.io/lowdown-pages/servers/io.github.abhishekash/mcp-trace-inspector.json",
-      "facts": [
-        "declared_package_not_found"
-      ],
-      "last_checked_on": "2026-12-06"
+      "facts": [],
+      "last_checked_on": null
     },
     {
       "name": "io.github.adarshba/bitbucket-data-center-mcp",
@@ -5237,10 +5233,8 @@
       "name": "io.github.kuzivaai/regula",
       "page": "https://petshopbros.github.io/lowdown-pages/servers/io.github.kuzivaai/regula.html",
       "json": "https://petshopbros.github.io/lowdown-pages/servers/io.github.kuzivaai/regula.json",
-      "facts": [
-        "declared_package_not_found"
-      ],
-      "last_checked_on": "2026-12-06"
+      "facts": [],
+      "last_checked_on": null
     },
     {
       "name": "io.github.lambdabypi/leangate",
@@ -6027,10 +6021,8 @@
       "name": "io.github.simplemindedbot/mnemex",
       "page": "https://petshopbros.github.io/lowdown-pages/servers/io.github.simplemindedbot/mnemex.html",
       "json": "https://petshopbros.github.io/lowdown-pages/servers/io.github.simplemindedbot/mnemex.json",
-      "facts": [
-        "declared_package_yanked"
-      ],
-      "last_checked_on": "2026-12-06"
+      "facts": [],
+      "last_checked_on": null
     },
     {
       "name": "io.github.sjk4425/ncloud-gov",

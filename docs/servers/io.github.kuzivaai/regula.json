@@ -4,44 +4,23 @@
   "page_url": "https://petshopbros.github.io/lowdown-pages/servers/io.github.kuzivaai/regula.html",
   "json_url": "https://petshopbros.github.io/lowdown-pages/servers/io.github.kuzivaai/regula.json",
   "api_url": "https://lowdown-proxy.vercel.app/api/reputation/mcp:io.github.kuzivaai/regula",
-  "facts": [
-    {
-      "code": "declared_package_not_found",
-      "registry_type": "pypi",
-      "identifier": "regula-ai",
-      "not_found_kind": "no_releases",
-      "since": {
-        "on": "2026-10-23",
-        "basis": "first_check"
-      }
-    }
-  ],
+  "facts": [],
   "registry": {
     "status": "active",
     "version": "1.9.0",
     "first_seen_on": "2026-10-19",
     "baseline": true,
     "removed_on": null,
-    "changes": []
+    "changes": [
+      {
+        "detected_on": "2026-12-07",
+        "kind": "packages",
+        "old_value": null,
+        "new_value": null
+      }
+    ]
   },
-  "packages": [
-    {
-      "registry_type": "pypi",
-      "identifier": "regula-ai",
-      "declared_version": "1.9.0",
-      "transport": "stdio",
-      "state": {
-        "status": "not_found",
-        "latest": null,
-        "latest_yanked": null,
-        "project_status": "active",
-        "not_found_kind": "no_releases",
-        "not_found_confirmed": true
-      },
-      "first_checked_on": "2026-10-23",
-      "events": []
-    }
-  ],
+  "packages": [],
   "limits": [
     "Package code was not installed or run.",
     "Deprecation messages, yank reasons, descriptions and READMEs are not stored.",
