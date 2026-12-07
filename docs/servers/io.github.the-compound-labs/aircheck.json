@@ -4,18 +4,7 @@
   "page_url": "https://petshopbros.github.io/lowdown-pages/servers/io.github.the-compound-labs/aircheck.html",
   "json_url": "https://petshopbros.github.io/lowdown-pages/servers/io.github.the-compound-labs/aircheck.json",
   "api_url": "https://lowdown-proxy.vercel.app/api/reputation/mcp:io.github.the-compound-labs/aircheck",
-  "facts": [
-    {
-      "code": "declared_package_deprecated",
-      "registry_type": "npm",
-      "identifier": "aircheck-mcp",
-      "version": "0.6.0",
-      "since": {
-        "on": "2026-11-19",
-        "basis": "change"
-      }
-    }
-  ],
+  "facts": [],
   "registry": {
     "status": "active",
     "version": "0.6.0",
@@ -40,7 +29,7 @@
       "state": {
         "status": "found",
         "latest": "0.6.0",
-        "deprecated": true,
+        "deprecated": false,
         "not_found_confirmed": false
       },
       "first_checked_on": "2026-11-18",
@@ -48,6 +37,12 @@
         {
           "detected_on": "2026-11-19",
           "kind": "deprecated",
+          "old_value": "0.6.0",
+          "new_value": null
+        },
+        {
+          "detected_on": "2026-12-07",
+          "kind": "undeprecated",
           "old_value": "0.6.0",
           "new_value": null
         }
