@@ -59,6 +59,7 @@ footer{margin-top:3em;padding-top:1em;border-top:1px solid var(--line)}</style><
 <h2>6. Private observations (totals only)</h2>
 <p>The radar rules confirmed 1,816 tool-definition changes. 1,243 of them (68%) came without a change in the server version. Since 23 October, the stdio sandbox has run 53,645 declared package versions, and 62.6% answered <code>tools/list</code> on their last run.</p>
 <ul><li>Tool-definition changes confirmed by the radar rules (R1–R3): 1,816, of which 1,243 without a server version change.</li><li>Declared-package facts recorded by the radar rules (P1–P7): 127.</li><li>stdio sandbox: 53,645 package versions run; 62.6% answered <code>tools/list</code> on their last run.</li></ul>
+<blockquote><strong>Correction (2026-12-09):</strong> the 68% divided by all radar records, including 128 tool-removal records (R3) that can overlap with R1 and R2. Without them, 1,243 of 1,688 changes (73.6%) came without a server version change. This is a floor: changes where the version could not be read count as not unchanged. The figures above are left as first published.</blockquote>
 <p>Per-server results are not published. To ask about access, open an issue: <a href="https://github.com/PetShopBros/lowdown-proxy/issues">https://github.com/PetShopBros/lowdown-proxy/issues</a></p>
 <p class="muted"><em>Basis: Radar rules (scanner/RADAR.md) recorded in the month; stdio sandbox state since the first runs on 2026-10-23 (sandbox/README.md). Totals only. Reproducible from the public dataset: no.</em></p>
 <h2>7. Method and data</h2>
