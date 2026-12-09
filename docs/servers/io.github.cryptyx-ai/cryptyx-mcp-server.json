@@ -58,7 +58,7 @@
       "transport": "stdio",
       "state": {
         "status": "found",
-        "latest": "0.12.3",
+        "latest": "0.15.1",
         "deprecated": false,
         "not_found_confirmed": false
       },
@@ -93,6 +93,12 @@
           "kind": "latest_changed",
           "old_value": "0.12.1",
           "new_value": "0.12.3"
+        },
+        {
+          "detected_on": "2026-12-09",
+          "kind": "latest_changed",
+          "old_value": "0.12.3",
+          "new_value": "0.15.1"
         }
       ]
     }
