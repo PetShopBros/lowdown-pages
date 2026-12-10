@@ -4,18 +4,7 @@
   "page_url": "https://petshopbros.github.io/lowdown-pages/servers/io.github.sedis-ab/mcp.html",
   "json_url": "https://petshopbros.github.io/lowdown-pages/servers/io.github.sedis-ab/mcp.json",
   "api_url": "https://lowdown-proxy.vercel.app/api/reputation/mcp:io.github.sedis-ab/mcp",
-  "facts": [
-    {
-      "code": "declared_package_deprecated",
-      "registry_type": "npm",
-      "identifier": "@sedis/mcp",
-      "version": "1.2.1",
-      "since": {
-        "on": "2026-12-09",
-        "basis": "change"
-      }
-    }
-  ],
+  "facts": [],
   "registry": {
     "status": "deprecated",
     "version": "1.2.1",
@@ -50,9 +39,9 @@
       "declared_version": "1.2.1",
       "transport": "stdio",
       "state": {
-        "status": "found",
-        "latest": "1.2.1",
-        "deprecated": true,
+        "status": "not_found",
+        "latest": null,
+        "deprecated": null,
         "not_found_confirmed": false
       },
       "first_checked_on": "2026-10-22",
@@ -60,6 +49,12 @@
         {
           "detected_on": "2026-12-09",
           "kind": "deprecated",
+          "old_value": "1.2.1",
+          "new_value": null
+        },
+        {
+          "detected_on": "2026-12-10",
+          "kind": "not_found",
           "old_value": "1.2.1",
           "new_value": null
         }
