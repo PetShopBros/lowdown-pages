@@ -7,7 +7,7 @@
   "facts": [],
   "registry": {
     "status": "active",
-    "version": "1.24.90",
+    "version": "1.24.94",
     "first_seen_on": "2026-10-19",
     "baseline": true,
     "removed_on": null,
@@ -77,6 +77,18 @@
         "kind": "version",
         "old_value": "1.24.85",
         "new_value": "1.24.90"
+      },
+      {
+        "detected_on": "2026-12-13",
+        "kind": "packages",
+        "old_value": null,
+        "new_value": null
+      },
+      {
+        "detected_on": "2026-12-13",
+        "kind": "version",
+        "old_value": "1.24.90",
+        "new_value": "1.24.94"
       }
     ]
   },
@@ -84,7 +96,7 @@
     {
       "registry_type": "pypi",
       "identifier": "elesync",
-      "declared_version": "1.24.90",
+      "declared_version": "1.24.94",
       "transport": "stdio",
       "state": {
         "status": "found",
