@@ -17,16 +17,40 @@
   ],
   "registry": {
     "status": "active",
-    "version": "1.0.1",
+    "version": "3.0.3",
     "first_seen_on": "2026-10-19",
     "baseline": true,
-    "removed_on": "2026-11-23",
+    "removed_on": null,
     "changes": [
       {
         "detected_on": "2026-11-23",
         "kind": "removed",
         "old_value": null,
         "new_value": null
+      },
+      {
+        "detected_on": "2026-12-16",
+        "kind": "description",
+        "old_value": null,
+        "new_value": null
+      },
+      {
+        "detected_on": "2026-12-16",
+        "kind": "packages",
+        "old_value": null,
+        "new_value": null
+      },
+      {
+        "detected_on": "2026-12-16",
+        "kind": "restored",
+        "old_value": null,
+        "new_value": null
+      },
+      {
+        "detected_on": "2026-12-16",
+        "kind": "version",
+        "old_value": "1.0.1",
+        "new_value": "3.0.3"
       }
     ]
   },
@@ -34,7 +58,7 @@
     {
       "registry_type": "npm",
       "identifier": "@beremaran/godot-agent-loop",
-      "declared_version": "1.0.1",
+      "declared_version": "3.0.3",
       "transport": "stdio",
       "state": {
         "status": "not_found",
