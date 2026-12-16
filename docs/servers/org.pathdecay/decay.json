@@ -1,0 +1,73 @@
+{
+  "schema": "lowdown-server-page/1",
+  "name": "org.pathdecay/decay",
+  "page_url": "https://petshopbros.github.io/lowdown-pages/servers/org.pathdecay/decay.html",
+  "json_url": "https://petshopbros.github.io/lowdown-pages/servers/org.pathdecay/decay.json",
+  "api_url": "https://lowdown-proxy.vercel.app/api/reputation/mcp:org.pathdecay/decay",
+  "facts": [
+    {
+      "code": "declared_package_not_found",
+      "registry_type": "pypi",
+      "identifier": "pathdecay",
+      "not_found_kind": "no_project",
+      "since": {
+        "on": "2026-12-15",
+        "basis": "change"
+      }
+    }
+  ],
+  "registry": {
+    "status": "active",
+    "version": "1.0.0",
+    "first_seen_on": "2026-12-10",
+    "baseline": false,
+    "removed_on": null,
+    "changes": [
+      {
+        "detected_on": "2026-12-10",
+        "kind": "new",
+        "old_value": null,
+        "new_value": null
+      }
+    ]
+  },
+  "packages": [
+    {
+      "registry_type": "pypi",
+      "identifier": "pathdecay",
+      "declared_version": "1.0.0",
+      "transport": "stdio",
+      "state": {
+        "status": "not_found",
+        "latest": null,
+        "latest_yanked": null,
+        "project_status": null,
+        "not_found_kind": "no_project",
+        "not_found_confirmed": true
+      },
+      "first_checked_on": "2026-12-10",
+      "events": [
+        {
+          "detected_on": "2026-12-15",
+          "kind": "not_found",
+          "old_value": "1.0.0",
+          "new_value": null
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "Package code was not installed or run.",
+    "Deprecation messages, yank reasons, descriptions and READMEs are not stored.",
+    "Deprecated, yanked and project status are flags set on npm or PyPI by the package owner or index. They are not a judgment by Lowdown.",
+    "HTTP 404 facts are listed only after a later check also returned 404.",
+    "\"First recorded\" is the date Lowdown first saw a state, not the date the state began."
+  ],
+  "source": {
+    "name": "Lowdown",
+    "dataset": "https://github.com/PetShopBros/lowdown-data",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Lowdown (https://github.com/PetShopBros/lowdown-data), CC BY 4.0"
+  }
+}

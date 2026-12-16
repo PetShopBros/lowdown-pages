@@ -4,17 +4,7 @@
   "page_url": "https://petshopbros.github.io/lowdown-pages/servers/io.github.beremaran/godot-agent-loop.html",
   "json_url": "https://petshopbros.github.io/lowdown-pages/servers/io.github.beremaran/godot-agent-loop.json",
   "api_url": "https://lowdown-proxy.vercel.app/api/reputation/mcp:io.github.beremaran/godot-agent-loop",
-  "facts": [
-    {
-      "code": "declared_package_not_found",
-      "registry_type": "npm",
-      "identifier": "@beremaran/godot-agent-loop",
-      "since": {
-        "on": "2026-10-26",
-        "basis": "change"
-      }
-    }
-  ],
+  "facts": [],
   "registry": {
     "status": "active",
     "version": "3.0.3",
@@ -61,10 +51,10 @@
       "declared_version": "3.0.3",
       "transport": "stdio",
       "state": {
-        "status": "not_found",
-        "latest": null,
-        "deprecated": null,
-        "not_found_confirmed": true
+        "status": "found",
+        "latest": "3.0.3",
+        "deprecated": false,
+        "not_found_confirmed": false
       },
       "first_checked_on": "2026-10-22",
       "events": [
@@ -73,6 +63,12 @@
           "kind": "not_found",
           "old_value": "3.0.1",
           "new_value": null
+        },
+        {
+          "detected_on": "2026-12-16",
+          "kind": "restored",
+          "old_value": null,
+          "new_value": "3.0.3"
         }
       ]
     }
