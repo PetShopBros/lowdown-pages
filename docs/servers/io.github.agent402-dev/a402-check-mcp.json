@@ -17,7 +17,7 @@
     }
   ],
   "registry": {
-    "status": "active",
+    "status": "deprecated",
     "version": "0.3.3",
     "first_seen_on": "2026-11-20",
     "baseline": false,
@@ -76,6 +76,12 @@
         "kind": "version",
         "old_value": "0.3.1",
         "new_value": "0.3.3"
+      },
+      {
+        "detected_on": "2026-12-17",
+        "kind": "status",
+        "old_value": "active",
+        "new_value": "deprecated"
       }
     ]
   },
