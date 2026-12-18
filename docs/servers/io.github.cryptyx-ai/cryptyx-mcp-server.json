@@ -7,7 +7,7 @@
   "facts": [],
   "registry": {
     "status": "active",
-    "version": "0.15.1",
+    "version": "0.15.2",
     "first_seen_on": "2026-10-19",
     "baseline": true,
     "removed_on": null,
@@ -65,6 +65,18 @@
         "kind": "version",
         "old_value": "0.12.3",
         "new_value": "0.15.1"
+      },
+      {
+        "detected_on": "2026-12-18",
+        "kind": "packages",
+        "old_value": null,
+        "new_value": null
+      },
+      {
+        "detected_on": "2026-12-18",
+        "kind": "version",
+        "old_value": "0.15.1",
+        "new_value": "0.15.2"
       }
     ]
   },
@@ -72,11 +84,11 @@
     {
       "registry_type": "npm",
       "identifier": "@cryptyx/mcp-server",
-      "declared_version": "0.15.1",
+      "declared_version": "0.15.2",
       "transport": "stdio",
       "state": {
         "status": "found",
-        "latest": "0.15.1",
+        "latest": "0.15.2",
         "deprecated": false,
         "not_found_confirmed": false
       },
@@ -117,6 +129,12 @@
           "kind": "latest_changed",
           "old_value": "0.12.3",
           "new_value": "0.15.1"
+        },
+        {
+          "detected_on": "2026-12-18",
+          "kind": "latest_changed",
+          "old_value": "0.15.1",
+          "new_value": "0.15.2"
         }
       ]
     }
