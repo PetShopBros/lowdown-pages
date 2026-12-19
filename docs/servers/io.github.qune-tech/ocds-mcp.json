@@ -4,7 +4,17 @@
   "page_url": "https://petshopbros.github.io/lowdown-pages/servers/io.github.qune-tech/ocds-mcp.html",
   "json_url": "https://petshopbros.github.io/lowdown-pages/servers/io.github.qune-tech/ocds-mcp.json",
   "api_url": "https://lowdown-proxy.vercel.app/api/reputation/mcp:io.github.qune-tech/ocds-mcp",
-  "facts": [],
+  "facts": [
+    {
+      "code": "declared_package_not_found",
+      "registry_type": "npm",
+      "identifier": "@qune-tech/ocds-mcp",
+      "since": {
+        "on": "2026-12-18",
+        "basis": "change"
+      }
+    }
+  ],
   "registry": {
     "status": "active",
     "version": "0.4.0",
@@ -23,7 +33,7 @@
         "status": "not_found",
         "latest": null,
         "deprecated": null,
-        "not_found_confirmed": false
+        "not_found_confirmed": true
       },
       "first_checked_on": "2026-10-22",
       "events": [
