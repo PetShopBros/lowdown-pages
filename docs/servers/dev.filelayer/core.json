@@ -9,7 +9,7 @@
       "code": "declared_package_deprecated",
       "registry_type": "npm",
       "identifier": "@filelayer/core",
-      "version": "0.37.3",
+      "version": "0.38.2",
       "since": {
         "on": "2026-12-16",
         "basis": "change"
@@ -18,7 +18,7 @@
   ],
   "registry": {
     "status": "active",
-    "version": "0.37.3",
+    "version": "0.38.1",
     "first_seen_on": "2026-10-19",
     "baseline": true,
     "removed_on": null,
@@ -142,6 +142,18 @@
         "kind": "version",
         "old_value": "0.37.2",
         "new_value": "0.37.3"
+      },
+      {
+        "detected_on": "2026-12-20",
+        "kind": "packages",
+        "old_value": null,
+        "new_value": null
+      },
+      {
+        "detected_on": "2026-12-20",
+        "kind": "version",
+        "old_value": "0.37.3",
+        "new_value": "0.38.1"
       }
     ]
   },
@@ -149,11 +161,11 @@
     {
       "registry_type": "npm",
       "identifier": "@filelayer/core",
-      "declared_version": "0.37.3",
+      "declared_version": "0.38.1",
       "transport": "stdio",
       "state": {
         "status": "found",
-        "latest": "0.37.3",
+        "latest": "0.38.2",
         "deprecated": true,
         "not_found_confirmed": false
       },
@@ -230,6 +242,12 @@
           "kind": "latest_changed",
           "old_value": "0.37.2",
           "new_value": "0.37.3"
+        },
+        {
+          "detected_on": "2026-12-20",
+          "kind": "latest_changed",
+          "old_value": "0.37.3",
+          "new_value": "0.38.2"
         }
       ]
     }
