@@ -7,7 +7,7 @@
   "facts": [],
   "registry": {
     "status": "active",
-    "version": "1.0.510",
+    "version": "1.0.512",
     "first_seen_on": "2026-10-19",
     "baseline": true,
     "removed_on": null,
@@ -557,6 +557,12 @@
         "kind": "version",
         "old_value": "1.0.507",
         "new_value": "1.0.510"
+      },
+      {
+        "detected_on": "2026-12-21",
+        "kind": "version",
+        "old_value": "1.0.510",
+        "new_value": "1.0.512"
       }
     ]
   },
