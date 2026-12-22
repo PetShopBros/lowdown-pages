@@ -7,7 +7,7 @@
   "facts": [],
   "registry": {
     "status": "active",
-    "version": "0.6.0",
+    "version": "0.6.2",
     "first_seen_on": "2026-10-19",
     "baseline": true,
     "removed_on": null,
@@ -47,6 +47,18 @@
         "kind": "version",
         "old_value": "0.5.0",
         "new_value": "0.6.0"
+      },
+      {
+        "detected_on": "2026-12-22",
+        "kind": "packages",
+        "old_value": null,
+        "new_value": null
+      },
+      {
+        "detected_on": "2026-12-22",
+        "kind": "version",
+        "old_value": "0.6.0",
+        "new_value": "0.6.2"
       }
     ]
   },
@@ -54,7 +66,7 @@
     {
       "registry_type": "npm",
       "identifier": "@social0/mcp",
-      "declared_version": "0.6.0",
+      "declared_version": "0.6.2",
       "transport": "stdio",
       "state": {
         "status": "found",
