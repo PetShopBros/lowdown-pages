@@ -7,7 +7,7 @@
   "facts": [],
   "registry": {
     "status": "active",
-    "version": "2.1.0",
+    "version": "3.1.1",
     "first_seen_on": "2026-10-19",
     "baseline": true,
     "removed_on": null,
@@ -53,6 +53,30 @@
         "kind": "version",
         "old_value": "2.0.0",
         "new_value": "2.1.0"
+      },
+      {
+        "detected_on": "2026-12-23",
+        "kind": "description",
+        "old_value": null,
+        "new_value": null
+      },
+      {
+        "detected_on": "2026-12-23",
+        "kind": "packages",
+        "old_value": null,
+        "new_value": null
+      },
+      {
+        "detected_on": "2026-12-23",
+        "kind": "remotes",
+        "old_value": null,
+        "new_value": null
+      },
+      {
+        "detected_on": "2026-12-23",
+        "kind": "version",
+        "old_value": "2.1.0",
+        "new_value": "3.1.1"
       }
     ]
   },
@@ -60,11 +84,11 @@
     {
       "registry_type": "npm",
       "identifier": "@khalidsaidi/ragmap-mcp",
-      "declared_version": "2.1.0",
+      "declared_version": "3.1.1",
       "transport": "stdio",
       "state": {
         "status": "found",
-        "latest": "2.1.0",
+        "latest": "3.4.0",
         "deprecated": false,
         "not_found_confirmed": false
       },
@@ -93,6 +117,12 @@
           "kind": "latest_changed",
           "old_value": "2.0.0",
           "new_value": "2.1.0"
+        },
+        {
+          "detected_on": "2026-12-23",
+          "kind": "latest_changed",
+          "old_value": "2.1.0",
+          "new_value": "3.4.0"
         }
       ]
     }
