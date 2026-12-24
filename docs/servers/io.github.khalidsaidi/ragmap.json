@@ -7,7 +7,7 @@
   "facts": [],
   "registry": {
     "status": "active",
-    "version": "3.1.1",
+    "version": "3.4.0",
     "first_seen_on": "2026-10-19",
     "baseline": true,
     "removed_on": null,
@@ -77,6 +77,18 @@
         "kind": "version",
         "old_value": "2.1.0",
         "new_value": "3.1.1"
+      },
+      {
+        "detected_on": "2026-12-24",
+        "kind": "packages",
+        "old_value": null,
+        "new_value": null
+      },
+      {
+        "detected_on": "2026-12-24",
+        "kind": "version",
+        "old_value": "3.1.1",
+        "new_value": "3.4.0"
       }
     ]
   },
@@ -84,7 +96,7 @@
     {
       "registry_type": "npm",
       "identifier": "@khalidsaidi/ragmap-mcp",
-      "declared_version": "3.1.1",
+      "declared_version": "3.4.0",
       "transport": "stdio",
       "state": {
         "status": "found",

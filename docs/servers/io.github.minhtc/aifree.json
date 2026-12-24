@@ -4,17 +4,7 @@
   "page_url": "https://petshopbros.github.io/lowdown-pages/servers/io.github.minhtc/aifree.html",
   "json_url": "https://petshopbros.github.io/lowdown-pages/servers/io.github.minhtc/aifree.json",
   "api_url": "https://lowdown-proxy.vercel.app/api/reputation/mcp:io.github.minhtc/aifree",
-  "facts": [
-    {
-      "code": "declared_package_not_found",
-      "registry_type": "npm",
-      "identifier": "@aifree/mcp",
-      "since": {
-        "on": "2026-12-21",
-        "basis": "change"
-      }
-    }
-  ],
+  "facts": [],
   "registry": {
     "status": "active",
     "version": "1.1.0",
@@ -45,38 +35,16 @@
         "kind": "version",
         "old_value": "1.0.1",
         "new_value": "1.1.0"
+      },
+      {
+        "detected_on": "2026-12-24",
+        "kind": "packages",
+        "old_value": null,
+        "new_value": null
       }
     ]
   },
-  "packages": [
-    {
-      "registry_type": "npm",
-      "identifier": "@aifree/mcp",
-      "declared_version": "1.1.0",
-      "transport": "stdio",
-      "state": {
-        "status": "not_found",
-        "latest": null,
-        "deprecated": null,
-        "not_found_confirmed": true
-      },
-      "first_checked_on": "2026-10-22",
-      "events": [
-        {
-          "detected_on": "2026-11-15",
-          "kind": "latest_changed",
-          "old_value": "1.0.1",
-          "new_value": "1.1.0"
-        },
-        {
-          "detected_on": "2026-12-21",
-          "kind": "not_found",
-          "old_value": "1.1.0",
-          "new_value": null
-        }
-      ]
-    }
-  ],
+  "packages": [],
   "limits": [
     "Package code was not installed or run.",
     "Deprecation messages, yank reasons, descriptions and READMEs are not stored.",

@@ -124,7 +124,7 @@
       "transport": "stdio",
       "state": {
         "status": "found",
-        "latest": "1.24.97",
+        "latest": "1.26.0",
         "latest_yanked": false,
         "project_status": "active",
         "not_found_kind": null,
@@ -173,6 +173,12 @@
           "kind": "latest_changed",
           "old_value": "1.24.96",
           "new_value": "1.24.97"
+        },
+        {
+          "detected_on": "2026-12-24",
+          "kind": "latest_changed",
+          "old_value": "1.24.97",
+          "new_value": "1.26.0"
         }
       ]
     }
