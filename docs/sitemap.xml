@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://petshopbros.github.io/lowdown-pages/</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://petshopbros.github.io/lowdown-pages/</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://petshopbros.github.io/lowdown-pages/servers/ai.aimentiontracker/mcp.html</loc><lastmod>2026-10-22</lastmod></url>
 <url><loc>https://petshopbros.github.io/lowdown-pages/servers/ai.bolthub/mcp.html</loc><lastmod>2026-11-30</lastmod></url>
 <url><loc>https://petshopbros.github.io/lowdown-pages/servers/ai.bolthub/registry.html</loc><lastmod>2026-10-22</lastmod></url>
@@ -12,7 +12,7 @@
 <url><loc>https://petshopbros.github.io/lowdown-pages/servers/ai.naumu/mcp.html</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://petshopbros.github.io/lowdown-pages/servers/ai.pidgeon/mcp.html</loc><lastmod>2026-12-01</lastmod></url>
 <url><loc>https://petshopbros.github.io/lowdown-pages/servers/ai.rapay/mcp-server.html</loc><lastmod>2026-10-22</lastmod></url>
-<url><loc>https://petshopbros.github.io/lowdown-pages/servers/ai.sendinel/mcp-server.html</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://petshopbros.github.io/lowdown-pages/servers/ai.sendinel/mcp-server.html</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://petshopbros.github.io/lowdown-pages/servers/ai.sentvia/mcp.html</loc><lastmod>2026-10-22</lastmod></url>
 <url><loc>https://petshopbros.github.io/lowdown-pages/servers/ai.shiplight/shiplight.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://petshopbros.github.io/lowdown-pages/servers/app.llmaudit/llmaudit.html</loc><lastmod>2026-10-22</lastmod></url>
@@ -52,6 +52,7 @@
 <url><loc>https://petshopbros.github.io/lowdown-pages/servers/com.solinkify/mcp.html</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://petshopbros.github.io/lowdown-pages/servers/com.star-meet/mcp-starmeet.html</loc><lastmod>2026-11-23</lastmod></url>
 <url><loc>https://petshopbros.github.io/lowdown-pages/servers/com.unifiedoffer/mcp-server.html</loc><lastmod>2026-11-23</lastmod></url>
+<url><loc>https://petshopbros.github.io/lowdown-pages/servers/com.zhiyuanv/aigccheck.html</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://petshopbros.github.io/lowdown-pages/servers/dev.filelayer/core.html</loc><lastmod>2026-12-21</lastmod></url>
 <url><loc>https://petshopbros.github.io/lowdown-pages/servers/dev.krusch/g-krusch.html</loc><lastmod>2026-11-27</lastmod></url>
 <url><loc>https://petshopbros.github.io/lowdown-pages/servers/dev.multimail/mcp-server.html</loc><lastmod>2026-12-08</lastmod></url>
@@ -219,6 +220,7 @@
 <url><loc>https://petshopbros.github.io/lowdown-pages/servers/io.github.bashbop/otito.html</loc><lastmod>2026-10-22</lastmod></url>
 <url><loc>https://petshopbros.github.io/lowdown-pages/servers/io.github.benswel/qr-for-agent.html</loc><lastmod>2026-11-10</lastmod></url>
 <url><loc>https://petshopbros.github.io/lowdown-pages/servers/io.github.beremaran/godot-agent-loop.html</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://petshopbros.github.io/lowdown-pages/servers/io.github.berserkerlabs/marcanet-mcp.html</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://petshopbros.github.io/lowdown-pages/servers/io.github.bgorzelic/ghostlink.html</loc><lastmod>2026-11-23</lastmod></url>
 <url><loc>https://petshopbros.github.io/lowdown-pages/servers/io.github.birthday-tools/edgarmcp.html</loc><lastmod>2026-12-07</lastmod></url>
 <url><loc>https://petshopbros.github.io/lowdown-pages/servers/io.github.blackhatshiftey/seam-runtime.html</loc><lastmod>2026-10-23</lastmod></url>
@@ -291,7 +293,7 @@
 <url><loc>https://petshopbros.github.io/lowdown-pages/servers/io.github.cyntrisec/cyntrisec.html</loc><lastmod>2026-12-22</lastmod></url>
 <url><loc>https://petshopbros.github.io/lowdown-pages/servers/io.github.dan24ou-cpu/agent-signal.html</loc><lastmod>2026-10-22</lastmod></url>
 <url><loc>https://petshopbros.github.io/lowdown-pages/servers/io.github.danielctc/ctc-monitor-mcp.html</loc><lastmod>2026-10-22</lastmod></url>
-<url><loc>https://petshopbros.github.io/lowdown-pages/servers/io.github.darknodebros/elesync.html</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://petshopbros.github.io/lowdown-pages/servers/io.github.darknodebros/elesync.html</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://petshopbros.github.io/lowdown-pages/servers/io.github.dataraum/dataraum.html</loc><lastmod>2026-11-23</lastmod></url>
 <url><loc>https://petshopbros.github.io/lowdown-pages/servers/io.github.datasynx/agentic-ai-shadowing.html</loc><lastmod>2026-11-23</lastmod></url>
 <url><loc>https://petshopbros.github.io/lowdown-pages/servers/io.github.datasynx/cartography.html</loc><lastmod>2026-11-23</lastmod></url>
@@ -349,7 +351,7 @@
 <url><loc>https://petshopbros.github.io/lowdown-pages/servers/io.github.goldentrii/proxy-veil.html</loc><lastmod>2026-10-22</lastmod></url>
 <url><loc>https://petshopbros.github.io/lowdown-pages/servers/io.github.gordonkjlee/factmem.html</loc><lastmod>2026-10-22</lastmod></url>
 <url><loc>https://petshopbros.github.io/lowdown-pages/servers/io.github.gowrishankar-infra/velaris.html</loc><lastmod>2026-10-23</lastmod></url>
-<url><loc>https://petshopbros.github.io/lowdown-pages/servers/io.github.gridlinegpu/mcp.html</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://petshopbros.github.io/lowdown-pages/servers/io.github.gridlinegpu/mcp.html</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://petshopbros.github.io/lowdown-pages/servers/io.github.h1-hunt/mintclub.html</loc><lastmod>2026-10-22</lastmod></url>
 <url><loc>https://petshopbros.github.io/lowdown-pages/servers/io.github.habenani/servicenow-mcp.html</loc><lastmod>2026-11-21</lastmod></url>
 <url><loc>https://petshopbros.github.io/lowdown-pages/servers/io.github.had0yun/gopeak.html</loc><lastmod>2026-11-13</lastmod></url>
@@ -391,7 +393,7 @@
 <url><loc>https://petshopbros.github.io/lowdown-pages/servers/io.github.jamesrez/valoria-intelligence.html</loc><lastmod>2026-11-23</lastmod></url>
 <url><loc>https://petshopbros.github.io/lowdown-pages/servers/io.github.jasonko/psquare.html</loc><lastmod>2026-10-23</lastmod></url>
 <url><loc>https://petshopbros.github.io/lowdown-pages/servers/io.github.jfarcand/iphone-mirroir-mcp.html</loc><lastmod>2026-11-03</lastmod></url>
-<url><loc>https://petshopbros.github.io/lowdown-pages/servers/io.github.jigarkkarangiya/adobe-commerce-docs-mcp.html</loc><lastmod>2026-12-08</lastmod></url>
+<url><loc>https://petshopbros.github.io/lowdown-pages/servers/io.github.jigarkkarangiya/adobe-commerce-docs-mcp.html</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://petshopbros.github.io/lowdown-pages/servers/io.github.jitsmaster/ctnp-mcp.html</loc><lastmod>2026-11-23</lastmod></url>
 <url><loc>https://petshopbros.github.io/lowdown-pages/servers/io.github.jmshinhwa/accessibility-statement-lint.html</loc><lastmod>2026-10-22</lastmod></url>
 <url><loc>https://petshopbros.github.io/lowdown-pages/servers/io.github.jmshinhwa/action-runtime-sunset-lint.html</loc><lastmod>2026-10-22</lastmod></url>
@@ -732,7 +734,7 @@
 <url><loc>https://petshopbros.github.io/lowdown-pages/servers/io.github.toreva/kit.html</loc><lastmod>2026-10-22</lastmod></url>
 <url><loc>https://petshopbros.github.io/lowdown-pages/servers/io.github.tresor4k/realdentalcosts-mcp.html</loc><lastmod>2026-10-30</lastmod></url>
 <url><loc>https://petshopbros.github.io/lowdown-pages/servers/io.github.truetick-gg/mcp.html</loc><lastmod>2026-12-02</lastmod></url>
-<url><loc>https://petshopbros.github.io/lowdown-pages/servers/io.github.trustscoreagent/mcp-server.html</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://petshopbros.github.io/lowdown-pages/servers/io.github.trustscoreagent/mcp-server.html</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://petshopbros.github.io/lowdown-pages/servers/io.github.turbyho/mem-context.html</loc><lastmod>2026-10-23</lastmod></url>
 <url><loc>https://petshopbros.github.io/lowdown-pages/servers/io.github.udhay-adithya/neopat-mcp.html</loc><lastmod>2026-12-07</lastmod></url>
 <url><loc>https://petshopbros.github.io/lowdown-pages/servers/io.github.ultrastarz/x402-sms.html</loc><lastmod>2026-10-22</lastmod></url>

@@ -7,7 +7,7 @@
   "facts": [],
   "registry": {
     "status": "active",
-    "version": "0.1.11",
+    "version": "0.1.12",
     "first_seen_on": "2026-11-16",
     "baseline": false,
     "removed_on": null,
@@ -101,6 +101,18 @@
         "kind": "version",
         "old_value": "0.1.10",
         "new_value": "0.1.11"
+      },
+      {
+        "detected_on": "2026-12-25",
+        "kind": "packages",
+        "old_value": null,
+        "new_value": null
+      },
+      {
+        "detected_on": "2026-12-25",
+        "kind": "version",
+        "old_value": "0.1.11",
+        "new_value": "0.1.12"
       }
     ]
   },
@@ -108,7 +120,7 @@
     {
       "registry_type": "npm",
       "identifier": "@gridlinegpu/mcp",
-      "declared_version": "0.1.11",
+      "declared_version": "0.1.12",
       "transport": "stdio",
       "state": {
         "status": "found",
