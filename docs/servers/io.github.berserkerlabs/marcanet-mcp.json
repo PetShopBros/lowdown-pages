@@ -4,21 +4,10 @@
   "page_url": "https://petshopbros.github.io/lowdown-pages/servers/io.github.berserkerlabs/marcanet-mcp.html",
   "json_url": "https://petshopbros.github.io/lowdown-pages/servers/io.github.berserkerlabs/marcanet-mcp.json",
   "api_url": "https://lowdown-proxy.vercel.app/api/reputation/mcp:io.github.BerserkerLabs/marcanet-mcp",
-  "facts": [
-    {
-      "code": "declared_package_deprecated",
-      "registry_type": "npm",
-      "identifier": "@berserkerlabshq/marcanet-mcp",
-      "version": "0.2.0",
-      "since": {
-        "on": "2026-12-25",
-        "basis": "change"
-      }
-    }
-  ],
+  "facts": [],
   "registry": {
     "status": "active",
-    "version": "0.2.0",
+    "version": "0.3.0",
     "first_seen_on": "2026-12-24",
     "baseline": false,
     "removed_on": null,
@@ -28,30 +17,35 @@
         "kind": "new",
         "old_value": null,
         "new_value": null
+      },
+      {
+        "detected_on": "2026-12-26",
+        "kind": "packages",
+        "old_value": null,
+        "new_value": null
+      },
+      {
+        "detected_on": "2026-12-26",
+        "kind": "version",
+        "old_value": "0.2.0",
+        "new_value": "0.3.0"
       }
     ]
   },
   "packages": [
     {
       "registry_type": "npm",
-      "identifier": "@berserkerlabshq/marcanet-mcp",
-      "declared_version": "0.2.0",
+      "identifier": "@berserkerlabs/marcanet-mcp",
+      "declared_version": "0.3.0",
       "transport": "stdio",
       "state": {
         "status": "found",
-        "latest": "0.2.0",
-        "deprecated": true,
+        "latest": "0.3.0",
+        "deprecated": false,
         "not_found_confirmed": false
       },
-      "first_checked_on": "2026-12-24",
-      "events": [
-        {
-          "detected_on": "2026-12-25",
-          "kind": "deprecated",
-          "old_value": "0.2.0",
-          "new_value": null
-        }
-      ]
+      "first_checked_on": "2026-12-26",
+      "events": []
     }
   ],
   "limits": [
