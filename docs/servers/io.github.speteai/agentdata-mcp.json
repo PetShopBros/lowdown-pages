@@ -21,7 +21,7 @@
     "version": "2.8.0",
     "first_seen_on": "2026-10-19",
     "baseline": true,
-    "removed_on": null,
+    "removed_on": "2026-12-27",
     "changes": [
       {
         "detected_on": "2026-11-17",
@@ -88,6 +88,12 @@
         "kind": "version",
         "old_value": "2.7.0",
         "new_value": "2.8.0"
+      },
+      {
+        "detected_on": "2026-12-27",
+        "kind": "removed",
+        "old_value": null,
+        "new_value": null
       }
     ]
   },
