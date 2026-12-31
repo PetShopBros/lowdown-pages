@@ -18,7 +18,7 @@
   ],
   "registry": {
     "status": "active",
-    "version": "1.0.0-beta.11.1",
+    "version": "1.0.0-beta.11.2",
     "first_seen_on": "2026-10-19",
     "baseline": true,
     "removed_on": null,
@@ -178,6 +178,18 @@
         "kind": "version",
         "old_value": "1.0.0-beta.11",
         "new_value": "1.0.0-beta.11.1"
+      },
+      {
+        "detected_on": "2026-12-31",
+        "kind": "packages",
+        "old_value": null,
+        "new_value": null
+      },
+      {
+        "detected_on": "2026-12-31",
+        "kind": "version",
+        "old_value": "1.0.0-beta.11.1",
+        "new_value": "1.0.0-beta.11.2"
       }
     ]
   },
@@ -185,7 +197,7 @@
     {
       "registry_type": "npm",
       "identifier": "tillbooks",
-      "declared_version": "1.0.0-beta.11.1",
+      "declared_version": "1.0.0-beta.11.2",
       "transport": "stdio",
       "state": {
         "status": "found",
